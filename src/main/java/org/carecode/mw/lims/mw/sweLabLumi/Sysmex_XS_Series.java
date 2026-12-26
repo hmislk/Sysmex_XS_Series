@@ -29,7 +29,7 @@ public class Sysmex_XS_Series {
             SettingsLoader.loadSettings();
             logger.info("Settings loaded successfully.");
             DataBundle pdb = new DataBundle();
-            PatientRecord patientRecord = new PatientRecord(0, "1212", "1212", "Buddhika", "Ari", "Male", "Sinhalese", "19750914", "Galle", "0715812399", "Niluka GUnasekara");
+            PatientRecord patientRecord = new PatientRecord(0, "1212", "1212", "Test Patient", "Test Patient", "Male", "Sinhalese", "20000101", "Test Address", "0000000000", "Test Doctor");
             
             pdb.setPatientRecord(patientRecord);
 
