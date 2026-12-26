@@ -368,7 +368,7 @@ public class Sysmex_XS_Series_Server {
             logger.debug("Creating Patient record ");
             patientRecord = getPatientDataBundle().getPatientRecord();
             if (patientRecord.getPatientName() == null) {
-                patientRecord.setPatientName("Buddhika");
+                patientRecord.setPatientName("Test Patient");
             }
             patientRecord.setFrameNumber(frameNumber);
             String pm = createLimsPatientRecord(patientRecord);
